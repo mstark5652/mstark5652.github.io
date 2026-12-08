@@ -438,6 +438,11 @@ a {
       font-size: 0.78rem;
       font-weight: 600;
     }
+
+    .project__status {
+      background: var(--surface-2);
+      color: var(--text-3);
+    }
   }
 
   &__title {

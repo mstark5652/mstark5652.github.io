@@ -7,7 +7,7 @@ export default {
     eyebrow: "Founder, Stark Tech",
     title: "I help founders turn ideas into shipped products.",
     intro:
-      "Product strategy, custom development, and hands-on technical leadership for startups. I've built and launched products across digital health, AI, sports, and live events, including my own.",
+      "Product strategy, custom development, and hands-on technical leadership for startups. I've built and launched products across digital health, cybersecurity, AI, and more, including my own.",
     primaryCta: "Work with me",
     secondaryCta: "See the work",
   },

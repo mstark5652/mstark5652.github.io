@@ -20,13 +20,14 @@ const Work = () => (
             <img src={project.img.src} alt={project.img.title} loading="lazy" />
           </div>
           <ul className="project__tags" aria-label="Tags">
+            {project.status && <li className="project__status">{project.status}</li>}
             {project.tags.map((tag) => (
               <li key={tag}>{tag}</li>
             ))}
           </ul>
           <h3 className="project__title">{project.title}</h3>
           <p className="project__desc">{project.description}</p>
-          <ArrowLink href={project.link.to}>{project.link.text}</ArrowLink>
+          {project.link && <ArrowLink href={project.link.to}>{project.link.text}</ArrowLink>}
         </li>
       ))}
     </ul>
